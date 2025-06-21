@@ -1,0 +1,151 @@
+
+/* עיצוב כללי */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #000;
+  color: #fff;
+  direction: rtl;
+}
+
+/* טקסט לולאה עליון */
+.loop-text {
+  background: #7A00FF;
+  color: #fff;
+  padding: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.loop-text p span {
+  display: inline-block;
+  animation: loop 15s linear infinite;
+}
+@keyframes loop {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* וידאו רקע */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 15px;
+}
+.btn {
+  display: inline-block;
+  background: #7A00FF;
+  padding: 10px 25px;
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #5500b0;
+}
+
+/* תפריט ניווט */
+.main-nav {
+  background: #111;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.main-nav li {
+  display: inline-block;
+  margin: 0 15px;
+}
+.main-nav a {
+  color: #7A00FF;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* אזורים כלליים */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.about-grid, .services-container, .portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.about-item, .service-box, .portfolio-item {
+  background: #111;
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+.about-item:hover, .service-box:hover, .portfolio-item:hover {
+  transform: translateY(-10px);
+}
+
+/* טופס יצירת קשר */
+.contact-form input, .contact-form textarea {
+  width: 90%;
+  max-width: 500px;
+  margin: 10px auto;
+  display: block;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
+.contact-form button {
+  background: #7A00FF;
+  color: #fff;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.contact-form button:hover {
+  background: #5500b0;
+}
+
+/* עבודות */
+.portfolio-item video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* פוטר */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+footer .socials a {
+  color: #7A00FF;
+  margin: 0 5px;
+  text-decoration: none;
+}
